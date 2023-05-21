@@ -1,5 +1,5 @@
-# Company
-## Create Company
+# 1. Company
+## 1.1. Create Company
 Creates company based on provided parameters.
 
 ### Authentication
@@ -34,7 +34,10 @@ _here might have been TS request_
 }
 ```
 
-## Index Companies
+### Success status
+[201 Created](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/201)
+
+## 1.2. Index Companies
 Shows all companies.
 ### Authentication
 
@@ -67,7 +70,10 @@ _here might have been TS request_
 ]
 ```
 
-## Show Company
+### Success status
+[200 OK](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/200)
+
+## 1.3. Show Company
 Shows specific company.
 ### Authentication
 
@@ -94,7 +100,10 @@ _here might have been TS request_
 }
 ```
 
-## Update Company
+### Success status
+[200 OK](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/200)
+
+## 1.4. Update Company
 Updates specific company.
 
 ### Authentication
@@ -129,7 +138,31 @@ _here might have been TS request_
     "name": "HeadHunter42"
 }
 ```
-## Delete Company
+
+### Success status
+[200 OK](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/200)
+
+## 1.5. Delete Company
+Deletes specific company.
+### Authentication
+
+### URL
+`DELETE /companies/{company-id}`
+
+### Request Parameters
+No parameters required.
+
+### Example Request
+_here might have been TS request_
+
+### Response Parameters
+None.
+
+### Example Response
+No response.
+
+### Success status
+[204 No Content](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/204)
 
 # User
 ## Create
