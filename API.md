@@ -62,6 +62,33 @@ _here might have been TS request_
 ]
 ```
 
+## Show Company
+Shows specific company.
+### Authentication
+
+### URL
+`GET /companies/{company-id}`
+
+### Request Parameters
+No parameters required.
+
+### Example Request
+_here might have been TS request_
+
+### Response Parameters
+| Parameter  | Type | Description |
+| ------------- | ------------- | -------------- |
+| id  | long  | id of the requested company |
+| name  | string  | Name of the requested company |
+
+### Example Response
+```json
+{
+    "id": 1,
+    "name": "HeadHunter"
+}
+```
+
 ## Update Company
 ## Delete Company
 
