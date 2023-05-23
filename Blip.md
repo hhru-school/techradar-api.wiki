@@ -76,7 +76,7 @@ _here might have been TS request_
 
 ### Example Response
 ```json
-
+[
     {
         "id": 1,
         "name": "PostgreSQL",
