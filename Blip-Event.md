@@ -310,26 +310,3 @@ _here might have been TS request_
 
 ### Success status
 [200 OK](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/200)
-
-## 7.5. Delete Blip Event
-Deletes specific Blip Event.
-It can be deleted only when no entity (radar version) has reference to it, otherwise (for now) it's gonna be 500 response.
-### Authentication
-
-### URL
-`DELETE /blip-events/{blip-event-id}`
-
-### Request Parameters
-No parameters required.
-
-### Example Request
-_here might have been TS request_
-
-### Response Parameters
-None.
-
-### Example Response
-No response.
-
-### Success status
-[204 No Content](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/204)
