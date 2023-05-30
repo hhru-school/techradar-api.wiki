@@ -1,1 +1,0 @@
-29.05.2023 - since 1.0.9 insert and move query parameters in blip events will be replaced by is-insert and is-move
